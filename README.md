@@ -50,20 +50,6 @@ CampusX_NLP_Project/
 └── README.md
 ```
 
-## Screenshots
-
-> Add your screenshots inside an `assets/` folder (for example, `assets/text_mode.png` and `assets/csv_mode.png`) and uncomment the lines below.
-
-```markdown
-<!--
-### Text Input Mode
-![Text Input Mode](assets/text_mode.png)
-
-### CSV Analysis Mode
-![CSV Analysis Mode](assets/csv_mode.png)
--->
-```
-
 ## Models Used
 
 | Task | Model |
