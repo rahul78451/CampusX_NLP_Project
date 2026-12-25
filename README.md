@@ -6,6 +6,13 @@ A Streamlit web app for exploring and analyzing raw text or CSV datasets using s
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.69-FF4B4B?logo=streamlit&logoColor=white)
 ![Transformers](https://img.shields.io/badge/Hugging%20Face-Transformers-FFD21E?logo=huggingface&logoColor=black)
 ![spaCy](https://img.shields.io/badge/spaCy-3.8-09A3D5?logo=spacy&logoColor=white)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit%20Cloud-FF4B4B?logo=streamlit&logoColor=white)](https://rahul78451-campusx-nlp-project-app-7xp0rp.streamlit.app)
+
+## Live Demo
+
+Try the deployed app here: **[Interactive Text Analysis Platform](https://rahul78451-campusx-nlp-project-app-7xp0rp.streamlit.app)**
+
+> First analysis on a cold start may take a moment while the Hugging Face models load.
 
 ## Features
 
